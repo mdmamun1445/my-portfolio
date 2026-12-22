@@ -12,6 +12,7 @@
     <meta name="robots" content="index, follow">
 
     <link rel="canonical" href="https://my-portfolio.webforge11.workers.dev/seo-services">
+
     <meta property="og:title" content="SEO Specialist & Meta Ads Expert | MD MAMUN">
     <meta property="og:description" content="SEO services and Meta Ads management to help businesses improve visibility, attract customers and grow online.">
     <meta property="og:type" content="website">
@@ -23,15 +24,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-RNDS5J6CTK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-RNDS5J6CTK');
-</script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RNDS5J6CTK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-RNDS5J6CTK');
+    </script>
 
     <style>
         * {
@@ -102,7 +102,8 @@
             max-width: 900px;
         }
 
-        h1 span, h2 span {
+        h1 span,
+        h2 span {
             color: #69e0c0;
         }
 
@@ -164,7 +165,9 @@
             font-size: 19px;
         }
 
-        .card p, .content p, .content li {
+        .card p,
+        .content p,
+        .content li {
             color: #c2c9dc;
         }
 
@@ -179,6 +182,92 @@
         .content ul {
             padding-left: 23px;
             margin: 12px 0 22px;
+        }
+
+        /* SEO Results Section */
+
+        .results-section {
+            padding-top: 65px;
+            padding-bottom: 65px;
+        }
+
+        .results-panel {
+            position: relative;
+            overflow: hidden;
+            padding: clamp(26px, 5vw, 52px);
+            border: 1px solid #29324a;
+            border-radius: 20px;
+            background:
+                radial-gradient(
+                    circle at 90% 5%,
+                    rgba(105, 224, 192, 0.13),
+                    transparent 30%
+                ),
+                linear-gradient(135deg, #11182b, #0e1728);
+        }
+
+        .results-heading {
+            max-width: 720px;
+            margin-bottom: 30px;
+        }
+
+        .results-heading h2 {
+            margin: 12px 0;
+        }
+
+        .results-heading p {
+            color: #c2c9dc;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 15px;
+        }
+
+        .result-card {
+            min-height: 155px;
+            padding: 23px 19px;
+            border: 1px solid rgba(105, 224, 192, 0.2);
+            border-radius: 14px;
+            background: rgba(7, 14, 28, 0.58);
+        }
+
+        .result-value {
+            display: block;
+            margin-bottom: 8px;
+            color: #69e0c0;
+            font-size: clamp(30px, 4vw, 43px);
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -1.5px;
+        }
+
+        .result-label {
+            display: block;
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        .results-note {
+            margin-top: 20px;
+            color: #aeb7ce;
+            font-size: 12px;
+        }
+
+        @media (max-width: 760px) {
+            .results-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 420px) {
+            .result-card {
+                min-height: 135px;
+                padding: 18px 15px;
+            }
         }
 
         .cta {
@@ -219,6 +308,8 @@
     </header>
 
     <main>
+
+        <!-- Hero Section -->
         <section class="hero container">
             <div class="eyebrow">SEO & Digital Marketing Services</div>
 
@@ -237,6 +328,7 @@
             <a class="button secondary" href="./">View My Portfolio</a>
         </section>
 
+        <!-- SEO Services -->
         <section class="container">
             <h2>My <span>SEO Services</span></h2>
 
@@ -246,6 +338,7 @@
             </p>
 
             <div class="grid">
+
                 <article class="card">
                     <h3>SEO Strategy</h3>
                     <p>
@@ -293,9 +386,11 @@
                         organic traffic to identify opportunities for improvement.
                     </p>
                 </article>
+
             </div>
         </section>
 
+        <!-- Meta Ads Management -->
         <section class="container">
             <h2><span>Meta Ads</span> Management</h2>
 
@@ -306,6 +401,7 @@
             </p>
 
             <div class="grid">
+
                 <article class="card">
                     <h3>Meta Ads Strategy</h3>
                     <p>
@@ -337,9 +433,62 @@
                         guide testing, budget decisions and improvements.
                     </p>
                 </article>
+
             </div>
         </section>
 
+        <!-- SEO Results Section -->
+        <section class="container results-section" aria-labelledby="results-title">
+            <div class="results-panel">
+
+                <div class="results-heading">
+                    <div class="eyebrow">SEO & Digital Marketing Results</div>
+
+                    <h2 id="results-title">
+                        Turning Search Visibility Into
+                        <span>Business Growth.</span>
+                    </h2>
+
+                    <p>
+                        A snapshot of my SEO and digital marketing experience,
+                        highlighting growth, advertising performance, keyword work
+                        and campaign management.
+                    </p>
+                </div>
+
+                <div class="results-grid">
+
+                    <article class="result-card">
+                        <span class="result-value">+150.8%</span>
+                        <span class="result-label">Organic Growth</span>
+                    </article>
+
+                    <article class="result-card">
+                        <span class="result-value">3.5X</span>
+                        <span class="result-label">ROAS</span>
+                    </article>
+
+                    <article class="result-card">
+                        <span class="result-value">80+</span>
+                        <span class="result-label">Keywords</span>
+                    </article>
+
+                    <article class="result-card">
+                        <span class="result-value">50+</span>
+                        <span class="result-label">Campaigns</span>
+                    </article>
+
+                </div>
+
+                <p class="results-note">
+                    Performance figures are portfolio highlights. Individual results
+                    can vary depending on the business, industry, budget and campaign period.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Why Work With an SEO Specialist -->
         <section class="container content">
             <h2>Why Work With an <span>SEO Specialist?</span></h2>
 
@@ -366,78 +515,78 @@
                 <li>Monitor performance and recommend data-informed improvements.</li>
             </ul>
         </section>
-        
-<section class="container content">
-    <h2>Who I Help With <span>SEO & Meta Ads</span></h2>
 
-    <p>
-        I help businesses improve their online visibility, reach relevant
-        audiences and attract potential customers through search engine
-        optimization and Meta advertising.
-    </p>
+        <!-- Who I Help -->
+        <section class="container content">
+            <h2>Who I Help With <span>SEO & Meta Ads</span></h2>
 
-    <h3>Small Businesses and Startups</h3>
-    <p>
-        Build a stronger online presence with a practical SEO strategy,
-        relevant keyword research and website improvements that help
-        potential customers find your services.
-    </p>
+            <p>
+                I help businesses improve their online visibility, reach relevant
+                audiences and attract potential customers through search engine
+                optimization and Meta advertising.
+            </p>
 
-    <h3>Service-Based Businesses</h3>
-    <p>
-        Improve search visibility for relevant services and help
-        potential customers discover and contact your business.
-    </p>
+            <h3>Small Businesses and Startups</h3>
+            <p>
+                Build a stronger online presence with a practical SEO strategy,
+                relevant keyword research and website improvements that help
+                potential customers find your services.
+            </p>
 
-    <h3>Businesses Running Meta Ads</h3>
-    <p>
-        Plan and optimize Facebook and Instagram advertising campaigns
-        through audience targeting, creative testing and performance tracking.
-    </p>
-</section>
+            <h3>Service-Based Businesses</h3>
+            <p>
+                Improve search visibility for relevant services and help
+                potential customers discover and contact your business.
+            </p>
 
-        
-<section class="container content">
-    <h2>Frequently Asked <span>Questions</span></h2>
+            <h3>Businesses Running Meta Ads</h3>
+            <p>
+                Plan and optimize Facebook and Instagram advertising campaigns
+                through audience targeting, creative testing and performance tracking.
+            </p>
+        </section>
 
-    <h3>What Does an SEO Specialist Do?</h3>
-    <p>
-        An SEO Specialist improves a website's search visibility through
-        keyword research, on-page optimization, technical SEO and helpful
-        content to support relevant organic traffic from Google.
-    </p>
+        <!-- FAQ -->
+        <section class="container content">
+            <h2>Frequently Asked <span>Questions</span></h2>
 
-    <h3>Why Does My Business Need SEO?</h3>
-    <p>
-        SEO can help potential customers discover your business when they
-        search online for relevant products or services. Results depend on
-        competition, website quality, content and other factors.
-    </p>
+            <h3>What Does an SEO Specialist Do?</h3>
+            <p>
+                An SEO Specialist improves a website's search visibility through
+                keyword research, on-page optimization, technical SEO and helpful
+                content to support relevant organic traffic from Google.
+            </p>
 
-    <h3>What Does a Meta Ads Expert Do?</h3>
-    <p>
-        A Meta Ads Expert plans, manages and optimizes advertising campaigns
-        on Facebook and Instagram to help businesses reach relevant audiences
-        and work toward goals such as leads, sales or website traffic.
-    </p>
+            <h3>Why Does My Business Need SEO?</h3>
+            <p>
+                SEO can help potential customers discover your business when they
+                search online for relevant products or services. Results depend on
+                competition, website quality, content and other factors.
+            </p>
 
-    <h3>Can SEO and Meta Ads Work Together?</h3>
-    <p>
-        Yes. SEO can support long-term organic visibility, while Meta Ads
-        can help businesses reach selected audiences through paid campaigns.
-        Combining them may support a broader digital marketing strategy.
-    </p>
+            <h3>What Does a Meta Ads Expert Do?</h3>
+            <p>
+                A Meta Ads Expert plans, manages and optimizes advertising campaigns
+                on Facebook and Instagram to help businesses reach relevant audiences
+                and work toward goals such as leads, sales or website traffic.
+            </p>
 
-    <h3>Do You Guarantee First-Page Google Rankings?</h3>
-    <p>
-        No ethical SEO specialist can guarantee a specific Google ranking.
-        SEO work focuses on improving relevance, technical accessibility,
-        content quality and overall search performance over time.
-    </p>
-</section>
+            <h3>Can SEO and Meta Ads Work Together?</h3>
+            <p>
+                Yes. SEO can support long-term organic visibility, while Meta Ads
+                can help businesses reach selected audiences through paid campaigns.
+                Combining them may support a broader digital marketing strategy.
+            </p>
 
+            <h3>Do You Guarantee First-Page Google Rankings?</h3>
+            <p>
+                No ethical SEO specialist can guarantee a specific Google ranking.
+                SEO work focuses on improving relevance, technical accessibility,
+                content quality and overall search performance over time.
+            </p>
+        </section>
 
-
+        <!-- Contact CTA -->
         <section class="container">
             <div class="cta">
                 <h2>Ready to Grow Your <span>Online Presence?</span></h2>
@@ -451,6 +600,7 @@
                 <a class="button secondary" href="./">Visit Homepage</a>
             </div>
         </section>
+
     </main>
 
     <footer>
